@@ -8,13 +8,13 @@ import time
 import unittest
 from pathlib import Path
 
-import job_watch
+import is_it_stuck
 
-SCRIPT = Path(job_watch.__file__)
+SCRIPT = Path(is_it_stuck.__file__)
 SECOND = 1 / 60
 
 
-class JobWatchTest(unittest.TestCase):
+class IsItStuckTest(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
@@ -58,12 +58,12 @@ class JobWatchTest(unittest.TestCase):
         self.assertEqual((code, said.split(":")[0]), (4, "NOT FOUND"))
 
     def test_the_quiet_limit_stays_between_three_and_ten_minutes(self):
-        self.assertEqual([job_watch.quiet_limit(minutes) for minutes in (5, 50, 500)], [3, 5, 10])
+        self.assertEqual([is_it_stuck.quiet_limit(minutes) for minutes in (5, 50, 500)], [3, 5, 10])
 
     def test_a_time_of_zero_is_refused(self):
         for given in (["--minutes", "0"], ["--minutes", "5", "--quiet", "0"], ["--minutes", "5", "--every", "0"]):
             with self.subTest(given=given), self.assertRaises(SystemExit):
-                job_watch.main([*given, "x"])
+                is_it_stuck.main([*given, "x"])
 
 
 if __name__ == "__main__":

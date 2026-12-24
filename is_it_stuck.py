@@ -1,6 +1,6 @@
 """Watch what a long background job writes and end as soon as it stops moving, so the session that waits wakes up.
 
-  python job_watch.py --minutes <expected minutes> <file or folder> [...]
+  python is_it_stuck.py --minutes <expected minutes> <file or folder> [...]
 
 Run it in the background beside the job, and stop it when the job ends. It only reads sizes and times; it never
 touches the job. Moving = a watched file, or a file directly inside a watched folder, changed size or time.

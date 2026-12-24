@@ -1,5 +1,5 @@
 {
-  "name": "job-watch",
+  "name": "is-it-stuck",
   "description": "Notices when a long background job is stuck, so you hear about it after minutes and not at the end.",
   "license": "MIT",
   "keywords": ["background", "long-running", "watchdog", "stuck"]
