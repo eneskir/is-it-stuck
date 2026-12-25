@@ -3,7 +3,7 @@
   python is_it_stuck.py --minutes <expected minutes> <file or folder> [...]
 
 Run it in the background beside the job, and stop it when the job ends. It only reads sizes and times; it never
-touches the job. Moving = a watched file, or a file directly inside a watched folder, changed size or time.
+touches the job. Moving = a watched file, or something directly inside a watched folder, changed size or time.
 Quiet limit: a tenth of the expected time, at least 3 and at most 10 minutes; --quiet <minutes> sets another one.
 Exit: 2 nothing moved for the quiet limit, 3 still moving after twice the expected time, 4 nothing to watch is there,
 1 the call itself was wrong.
