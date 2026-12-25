@@ -16,7 +16,7 @@ In Claude Code, type these two lines:
 Or copy it into your skills folder:
 
 ```
-git clone https://github.com/eneskir/is-it-stuck ~/.claude/skills/is-it-stuck
+git clone https://github.com/eneskir/is-it-stuck "$HOME/.claude/skills/is-it-stuck"
 ```
 
 Claude then uses it by itself when it starts a long job, or when you say "watch this job".

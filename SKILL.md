@@ -14,4 +14,5 @@ description: Notices when a long background job stops producing output, so a stu
    - 2 `STOPPED`: read the end of the log and check whether the job still runs. It may have just finished. If it is stuck, find the cause before you start it again.
    - 3 `LATE`: it still moves, so let it run. Tell the user the new expected time and start the watcher again.
    - 4 `NOT FOUND`: the path is wrong, or the job never started writing.
+   - 1: the call itself was wrong. Correct it and start the watcher again.
 5. Never stop a job that you did not start.
