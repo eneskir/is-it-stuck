@@ -1,6 +1,6 @@
 # is-it-stuck
 
-> **This skill has moved.** It lives with all the others in [one repository](https://github.com/eneskir/one-braincell-addons/tree/main/skills/is-it-stuck) and is kept up to date there.
+> **This skill has moved.** It lives with all the others in [Trust Issues](https://github.com/eneskir/trust-issues/tree/main/skills/is-it-stuck) and is kept up to date there.
 
 You ask your AI tool to run something that takes an hour. It gets stuck in the first minute, and nobody notices until the hour is over. is-it-stuck looks at what the job writes and ends as soon as that stops moving. The AI tool wakes up and can look for the cause.
 
